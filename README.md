@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **OPPO Unlock Tool** for Windows.
 
 <p align="center">
-  <a href="https://oppounlock.wonderchain.fun/">
+  <a href="https://oppounlock.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-OPPO%20Unlock%20Tool-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download OPPO Unlock Tool">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[oppounlock.wonderchain.fun](https://oppounlock.wonderchain.fun/)** |
-| **Full URL** | `https://oppounlock.wonderchain.fun/` |
+| **Direct link** | **[oppounlock.kolmods.com](https://oppounlock.kolmods.com/)** |
+| **Full URL** | `https://oppounlock.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — oppounlock.wonderchain.fun](https://oppounlock.wonderchain.fun/)** (link above)
+1. Click **[Download — oppounlock.kolmods.com](https://oppounlock.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://oppounlock.wonderchain.fun/"><strong>⬇ Download OPPO Unlock Tool now</strong></a></p>
+<p align="center"><a href="https://oppounlock.kolmods.com/"><strong>⬇ Download OPPO Unlock Tool now</strong></a></p>
 
 ---
 
